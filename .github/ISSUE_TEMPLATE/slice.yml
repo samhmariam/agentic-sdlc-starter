@@ -1,0 +1,50 @@
+name: Vertical slice
+description: One small, testable behaviour from an approved PRD
+labels: ["slice"]
+body:
+  - type: input
+    id: prd
+    attributes:
+      label: PRD
+      description: Path to the approved PRD in docs/prd/
+      placeholder: docs/prd/2026-12-gamification.md
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: 2–5 checkable statements. These become the tests.
+      placeholder: |
+        - Completing a lesson awards 10 points
+        - The dashboard shows the learner's total points
+    validations:
+      required: true
+  - type: input
+    id: blocked-by
+    attributes:
+      label: Blocked by
+      description: Issues that must merge first, or "none"
+      placeholder: "#11, #12"
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk tier
+      options: ["low", "medium", "high"]
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      description: Stage 1 runs everything as HITL. Mark AFK candidates for later stages.
+      options: ["hitl", "afk candidate"]
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Modules involved, ADRs to respect, anything the agent should know

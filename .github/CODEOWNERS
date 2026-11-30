@@ -1,0 +1,8 @@
+# Harness changes need the tech lead.
+# Replace @your-tech-lead with a real GitHub handle, then uncomment these lines.
+# /AGENTS.md          @your-tech-lead
+# /CLAUDE.md          @your-tech-lead
+# /.claude/           @your-tech-lead
+# /.github/           @your-tech-lead
+# /docs/adr/          @your-tech-lead
+# /pyproject.toml     @your-tech-lead
